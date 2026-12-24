@@ -56,7 +56,7 @@ The final report presents the research objectives, data preparation, data cleani
 
 - **R / Posit Cloud** — data cleaning, exploratory data analysis, and visualization
 - **SQL / Google BigQuery** — data validation, grouped analytical queries, and cross-tool validation with R
-- **Tableau** — planned dashboard development
+- **Tableau Public** — interactive dashboard development and publication
 - **Microsoft Word** — analytical reporting
 - **GitHub** — project documentation and version control
 
@@ -98,7 +98,8 @@ brfss-2024-diabetes-risk-analysis/
 │   └── Processed/
 │       └── clean_diabetes_data.csv
 ├── Docs/
-│   └── Diabetes_Risk_Analysis_Report.docx
+│   ├── Diabetes_Risk_Analysis_Report_Academic.docx
+│   └── Diabetes_Risk_Analysis_Report_Academic.pdf
 ├── Images/
 │   ├── 01_diabetes_status_distribution.png
 │   ├── 02_diabetes_by_sex.png
@@ -121,3 +122,31 @@ brfss-2024-diabetes-risk-analysis/
 │   └── 08_diabetes_by_income_level.sql
 ├── .gitignore
 └── README.md
+```
+
+## Limitations
+
+- The analysis is based on a development sample of 1,000 records rather than the full BRFSS 2024 dataset.
+- Survey weights were not applied, so the results are not nationally representative.
+- Missing responses reduced the number of valid records for some variables.
+- The observed associations do not establish causal relationships.
+
+## Public Health Implications
+
+The findings suggest that BMI, physical activity, education, and household income are important areas for further diabetes research. These patterns may help guide future studies on diabetes prevention, health education, and access to healthcare services.
+
+## Future Work
+
+- Analyze the full BRFSS 2024 dataset using appropriate survey weights.
+- Examine the impact of missing data.
+- Conduct multivariable analysis to better understand factors associated with diabetes.
+- Explore additional variables related to health equity and access to healthcare.
+- Expand the interactive dashboard.
+
+## Project Status
+
+The development sample analysis is complete, including data preparation, data cleaning, R analysis, SQL validation, Tableau visualization, and the final analytical report.
+
+## AI Assistance
+
+AI tools were used to support technical learning, code development, troubleshooting, report drafting, and language editing. Data processing, analysis, visualization, and project documentation were carried out through guided practice.
