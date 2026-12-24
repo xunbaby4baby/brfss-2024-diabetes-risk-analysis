@@ -28,6 +28,14 @@ The dashboard includes seven visualizations:
 
 The dashboard presents unweighted, exploratory results based on a development sample of 1,000 respondents. Findings are not nationally representative and do not establish causation.
 
+## Final Analysis Report
+
+The final report presents the research objectives, data preparation, data cleaning, analysis in R and SQL, Tableau visualizations, public health recommendations, and study limitations.
+
+- [View Final Report (PDF)](Docs/Diabetes_Risk_Analysis_Report_Academic.pdf)
+- [Final Report (Word)](Docs/Diabetes_Risk_Analysis_Report_Academic.docx)
+
+
 
 ## Project Objectives
 
