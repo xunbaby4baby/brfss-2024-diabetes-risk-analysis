@@ -10,6 +10,25 @@ The project follows the Google Data Analytics workflow:
 
 Because of computational resource limitations during development, the current exploratory analysis uses a **1,000-record development sample**. Results presented at this stage are exploratory and should not be interpreted as nationally representative U.S. prevalence estimates.
 
+## Interactive Tableau Dashboard
+
+An interactive Tableau dashboard was developed to visualize diabetes-related demographic, behavioral, and socioeconomic patterns using the BRFSS 2024 development sample.
+
+The dashboard includes seven visualizations:
+
+- Diabetes Status Distribution
+- Diabetes by Sex
+- Diabetes by Age Group
+- Diabetes by BMI Category
+- Diabetes by Physical Activity
+- Diabetes by Education Level
+- Diabetes by Income Level
+
+**[View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/xun.jian/viz/DiabetesRiskFactorsandPopulationHealthAnalysisintheUnitedStates/Dashboard1)**
+
+The dashboard presents unweighted, exploratory results based on a development sample of 1,000 respondents. Findings are not nationally representative and do not establish causation.
+
+
 ## Project Objectives
 
 - Examine diabetes status across demographic and socioeconomic groups.
