@@ -10,6 +10,12 @@ The project follows the Google Data Analytics workflow:
 
 Because of computational resource limitations during development, the current exploratory analysis uses a **1,000-record development sample**. Results presented at this stage are exploratory and should not be interpreted as nationally representative U.S. prevalence estimates.
 
+## Portfolio Case Study
+
+A concise, career-focused overview of the project, highlighting the analytical workflow, technical skills, key findings, and public health recommendations.
+
+[Read the Full Portfolio Case Study](./CASE_STUDY.md)
+
 ## Interactive Tableau Dashboard
 
 An interactive Tableau dashboard was developed to visualize diabetes-related demographic, behavioral, and socioeconomic patterns using the BRFSS 2024 development sample.
